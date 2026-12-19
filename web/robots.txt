@@ -1,0 +1,6 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Pokémon TCG Academy: everything here may be crawled and indexed.
+User-agent: *
+Allow: /
+
+Sitemap: __SITE_URL__/sitemap.xml
